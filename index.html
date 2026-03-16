@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>世界飞机节</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background: linear-gradient(135deg,#4facfe,#00f2fe);
+    color:white;
+    text-align:center;
+}
+
+header{
+    padding:80px 20px;
+}
+
+h1{
+    font-size:60px;
+}
+
+.card{
+    background:white;
+    color:#333;
+    max-width:600px;
+    margin:40px auto;
+    padding:40px;
+    border-radius:20px;
+}
+
+button{
+    margin-top:30px;
+    padding:15px 40px;
+    font-size:18px;
+    border:none;
+    border-radius:30px;
+    background:#ff4d4f;
+    color:white;
+    cursor:pointer;
+}
+
+.result{
+    margin-top:30px;
+    font-size:28px;
+    color:#ff4d4f;
+    font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>✈ 世界飞机节 ✈</h1>
+<p>年度幸运活动</p>
+</header>
+
+<div class="card">
+
+<p>我在打飞机活动中运气爆棚，触发暴击！</p>
+<p>已经连续打了 <b>10天</b> 飞机。</p>
+
+<button onclick="join()">我也要参加</button>
+
+<div class="result" id="result"></div>
+
+</div>
+
+<script>
+
+function join(){
+
+let days = prompt("请输入：你已连续打飞机多少天？");
+
+if(days != null && days != ""){
+document.getElementById("result").innerHTML =
+"你已连续打飞机 " + days + " 天<br><br>🏆 恭喜你成为飞机大王！<br>荣获全球最能打飞机奖！";
+}
+
+}
+
+</script>
+
+</body>
+</html>
